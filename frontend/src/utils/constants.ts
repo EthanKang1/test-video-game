@@ -1,0 +1,3 @@
+export const INITIAL_TILES_REMAINING = 30;
+export const INITIAL_GRID_RADIUS = 3;
+export const SCORE_MILESTONE_THRESHOLD = 1000;
